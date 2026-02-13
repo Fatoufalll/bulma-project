@@ -1,0 +1,5 @@
+
+body { background: #f5f7fa; }
+.list { display: flex; flex-direction: column; gap: .35rem; }
+.list-item { padding: .5rem; background: #fff; border-radius: 4px; display:block; text-decoration:none; color:#363636; }
+.list-item:hover { background: #f0f4f8; }
